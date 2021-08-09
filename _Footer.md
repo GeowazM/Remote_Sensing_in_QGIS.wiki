@@ -1,1 +1,1 @@
-Here you can ask about issues or questions. Create a new page with your question.
+Hello world!
